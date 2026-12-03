@@ -159,32 +159,53 @@
         </div>
       </article>
 
-      <!-- ===== Projet 3 : SAV ===== -->
-      <article class="projet-card" tabindex="0" role="button" aria-label="Voir le projet SAV">
-        <!-- Quand tu as ta capture : remplace la div ci-dessous par
-             <img src="img/sav.jpg" class="projet-img" alt="Aperçu de l'application SAV">
-             et ajoute la même image dans pd-images plus bas -->
-        <div class="projet-img projet-img-vide">
-          <i class="fa-regular fa-image"></i>
-          <span>Capture à venir</span>
-        </div>
-        <span class="projet-statut">En cours</span>
-        <h3>SAV — Service après-vente</h3>
-        <p>Application de gestion du service après-vente, en cours de développement.</p>
+      <!-- ===== Projet 3 : SAV Pro ===== -->
+      <article class="projet-card" tabindex="0" role="button" aria-label="Voir le projet SAV Pro">
+        <img src="img/sav.jpg" class="projet-img" alt="Tableau de bord administrateur de SAV Pro">
+        <h3>SAV Pro — Service après-vente</h3>
+        <p>Application de service après-vente : le client signale un problème sur sa commande, et l'administrateur suit et traite chaque demande.</p>
         <div class="projet-techs">
-          <!-- Ajoute ici les technologies utilisées -->
+          <span class="projet-tech">C#</span>
+          <span class="projet-tech">ASP.NET Core MVC</span>
+          <span class="projet-tech">SQL Server</span>
+          <span class="projet-tech">HTML</span>
+          <span class="projet-tech">CSS</span>
         </div>
         <span class="projet-voir">Voir le projet <i class="fa-solid fa-arrow-right"></i></span>
 
         <div class="projet-details" hidden>
           <div class="pd-images">
-            <!-- <img src="img/sav.jpg" alt="Aperçu de l'application SAV"> -->
+            <img src="img/sav-admin.jpg" alt="Tableau de bord de l'administrateur">
+            <img src="img/sav-client.jpg" alt="Espace client avec l'historique des demandes">
+            <img src="img/sav-nouvelle-demande.jpg" alt="Formulaire de nouvelle demande SAV">
+            <img src="img/sav-connexion.jpg" alt="Page de connexion de SAV Pro">
+            <img src="img/sav-inscription.jpg" alt="Page de création de compte de SAV Pro">
           </div>
           <div class="pd-techs">
-            <!-- Ajoute ici les technologies utilisées -->
+            <span class="projet-tech">C#</span>
+            <span class="projet-tech">ASP.NET Core MVC</span>
+            <span class="projet-tech">SQL Server</span>
+            <span class="projet-tech">HTML</span>
+            <span class="projet-tech">CSS</span>
           </div>
           <div class="pd-texte">
-            <p>Application de gestion du service après-vente, actuellement en cours de développement. La présentation complète sera ajoutée une fois le projet terminé.</p>
+            <p>SAV Pro est une application de gestion du service après-vente, développée en C# avec ASP.NET Core MVC et une base de données SQL Server (LocalDB). Elle propose deux espaces : un pour les clients et un pour l'administrateur.</p>
+            <h4>Comptes utilisateurs</h4>
+            <ul class="pk-list">
+              <li>Création de compte : prénom, nom, e-mail, téléphone facultatif et mot de passe avec confirmation.</li>
+              <li>Connexion avec deux rôles : client ou administrateur, chacun arrive sur son propre espace.</li>
+            </ul>
+            <h4>Espace client</h4>
+            <ul class="pk-list">
+              <li>Création d'une demande : numéro de commande, motif, description et photo facultative.</li>
+              <li>Historique de ses demandes avec leur statut.</li>
+            </ul>
+            <h4>Espace administrateur</h4>
+            <ul class="pk-list">
+              <li>Tableau de bord : nombre de demandes en attente, en cours, résolues et refusées, et nombre de clients.</li>
+              <li>Liste des dernières demandes et gestion des clients.</li>
+              <li>Statistiques des demandes par motif : produit défectueux, endommagé, manquant, erreur de commande.</li>
+            </ul>
           </div>
         </div>
       </article>
